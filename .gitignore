@@ -1,42 +1,60 @@
-# Node modules
-/node_modules/
+# Dependencies
+node_modules/
 
-# TypeScript build output
-/dist/
- 
-# Local environment files
-.env.*.local
+# Environment variables
+.env
+.env.*
+!.env.example
 
 # Logs
-*.log
 logs/
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Dependency directories
-bower_components/
+# Build files
+dist/
+build/
+out/
 
-# IDE files
+# Coverage
+coverage/
+
+# Cache
+.cache/
+.parcel-cache/
+.npm/
+.eslintcache
+
+# IDEs and Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS-specific files
+# OS files
 .DS_Store
 Thumbs.db
 
-# Coverage directory for tools like istanbul
-/coverage/
+# Temporary files
+tmp/
+temp/
 
-# Optional npm cache directory
-.npm/
+# Uploads (optional)
+uploads/
+public/uploads/
 
-# Yarn PnP files (if using Yarn PnP)
-.pnp.*
+# TypeScript
+*.tsbuildinfo
 
-# Next.js build output (if using Next.js)
-.next/
+# PM2
+.pm2/
 
-# Build artifacts for Docker (if using Docker)
+# Docker
 docker-compose.override.yml
-config.bat
+
+# Misc
+*.pid
+*.seed
+*.pid.lock
